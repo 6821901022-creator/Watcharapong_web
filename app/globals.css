@@ -24,3 +24,456 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ============================================= */
+/* นำโค้ดส่วนนี้ไปเพิ่มต่อท้ายไฟล์ app/globals.css ที่มีอยู่แล้ว */
+/* ธีมสีเลียนแบบเว็บไซต์สถานศึกษา (กรมท่า/น้ำเงินเข้ม + สีทอง) */
+/* ============================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #083965;
+  padding: 12px 30px;
+  color: #fff;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navbar-logo a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  text-decoration: none;
+  line-height: 1.3;
+}
+
+.logo-icon {
+  font-size: 26px;
+}
+
+.logo-sub {
+  display: block;
+  font-size: 12px;
+  font-weight: normal;
+  color: #cbd5e1;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.navbar-links a:hover {
+  color: #facc15;
+}
+
+.btn-register {
+  background-color: #facc15;
+  color: #083965 !important;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn-logout {
+  background-color: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-logout:hover {
+  background-color: #dc2626;
+}
+
+.navbar-loading {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* ---------- Layout ---------- */
+.main-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 50px;
+}
+
+/* ---------- Home / Hero ---------- */
+.hero-banner {
+  background: linear-gradient(135deg, #083965, #0f5896);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 0 0 16px 16px;
+  margin: 0 -20px 30px;
+}
+
+.hero-banner h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero-banner p {
+  font-size: 16px;
+  color: #dbeafe;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-hero-primary,
+.btn-hero-secondary {
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-hero-primary {
+  background-color: #facc15;
+  color: #083965;
+}
+
+.btn-hero-secondary {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+/* ---------- Quick links ---------- */
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.quick-link-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 22px 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.quick-link-icon {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.quick-link-card h3 {
+  font-size: 15px;
+  margin: 6px 0;
+  color: #083965;
+}
+
+.quick-link-card p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* ---------- News section ---------- */
+.news-section h2,
+.about-section h2 {
+  color: #083965;
+  border-left: 5px solid #facc15;
+  padding-left: 10px;
+  margin-bottom: 20px;
+}
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.news-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #083965;
+}
+
+.news-date {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.news-card h3 {
+  margin: 4px 0 0;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.about-section {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.about-section p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* ---------- Auth Forms (Login / Register) ---------- */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.auth-form {
+  background: #fff;
+  padding: 30px 35px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #083965;
+}
+
+.auth-form label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #334155;
+}
+
+.auth-form input,
+.auth-form select {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.auth-form input:focus,
+.auth-form select:focus {
+  outline: none;
+  border-color: #083965;
+}
+
+.auth-form button {
+  background-color: #083965;
+  color: #fff;
+  border: none;
+  padding: 11px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.auth-form button:hover {
+  background-color: #0f5896;
+}
+
+.auth-form button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.auth-form p {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.error-text {
+  color: #ef4444;
+  background-color: #fee2e2;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.success-text {
+  color: #16a34a;
+  background-color: #dcfce7;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* ---------- Profile ---------- */
+.profile-container {
+  text-align: center;
+}
+
+.profile-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  max-width: 400px;
+  margin: 20px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #083965;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.profile-info p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #334155;
+}
+
+/* ---------- Dashboard (student / teacher / director) ---------- */
+.dashboard-container {
+  padding-top: 20px;
+}
+
+.dashboard-header {
+  color: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+}
+
+.dashboard-header p {
+  margin: 0;
+  color: #e2e8f0;
+}
+
+.student-theme {
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+}
+
+.teacher-theme {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+}
+
+.director-theme {
+  background: linear-gradient(135deg, #083965, #0f5896);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.dashboard-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-card h3 {
+  margin-top: 0;
+  color: #1e293b;
+  font-size: 16px;
+}
+
+.wide-card {
+  grid-column: 1 / -1;
+}
+
+.big-number {
+  font-size: 30px;
+  font-weight: bold;
+  color: #083965;
+  margin: 8px 0 0;
+}
+
+.simple-list {
+  padding-left: 18px;
+  margin: 8px 0 0;
+  color: #475569;
+  font-size: 14px;
+}
+
+.simple-list li {
+  margin-bottom: 6px;
+}
+
+.simple-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.simple-table th,
+.simple-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.simple-table th {
+  color: #64748b;
+  font-weight: 600;
+}
